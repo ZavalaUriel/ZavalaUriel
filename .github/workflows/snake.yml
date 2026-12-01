@@ -37,12 +37,13 @@ jobs:
       - name: Pasar el 3D a grises y juntar imágenes
         run: |
           python3 .github/scripts/a-grises.py profile-3d-contrib/profile-3d-gris*.svg
-          cp profile-3d-contrib/profile-3d-gris*.svg dist/
+          mkdir -p salida
+          cp dist/*.svg profile-3d-contrib/profile-3d-gris*.svg salida/
 
       - name: Publicar en la rama output
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
-          build_dir: dist
+          build_dir: salida
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
