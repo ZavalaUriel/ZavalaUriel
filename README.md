@@ -1,6 +1,10 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1f1f1f,100:595959&height=210&section=header&text=Uriel%20Zavala&fontColor=f5f5f5&fontSize=64&fontAlignY=36&desc=Backend%20Developer%20%C2%B7%20Security%20%C2%B7%20Linux&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1f1f1f,100:595959&height=120&section=header" width="100%" />
 
 <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=58&duration=1800&pause=1600&color=E6E6E6&center=true&vCenter=true&width=760&height=80&lines=01010101+01011010;Uriel+Zavala" alt="Uriel Zavala" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=99999&color=8B8B8B&center=true&vCenter=true&width=460&height=28&repeat=false&lines=Backend+Developer" alt="Backend Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=8B8B8B&center=true&vCenter=true&width=460&height=36&lines=%3E+NestJS+%C2%B7+TypeScript+%C2%B7+Node.js;%3E+APIs+seguras+y+bien+probadas;%3E+Linux+%2F+Docker+%2F+AWS" alt="typing" />
 
