@@ -1,12 +1,12 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1f1f1f,100:595959&height=210&section=header&text=Uriel%20Zavala&fontColor=f5f5f5&fontSize=64&fontAlignY=36&desc=Backend%20Developer%20%C2%B7%20Security%20%C2%B7%20Linux&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
+
 <div align="center">
 
-# Uriel Zavala
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=8B8B8B&center=true&vCenter=true&width=460&height=36&lines=%3E+NestJS+%C2%B7+TypeScript+%C2%B7+Node.js;%3E+APIs+seguras+y+bien+probadas;%3E+Linux+%2F+Docker+%2F+AWS" alt="typing" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&pause=1200&color=3178C6&center=true&vCenter=true&width=420&height=40&lines=Backend+Developer;Security+%26+Linux;NestJS+%C2%B7+TypeScript" alt="typing" />
-
-<a href="mailto:zavalaurieloficial@gmail.com"><img src="https://img.shields.io/badge/-Email-3178C6?style=flat&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/ZavalaUriel"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/zavala-zavala-jos%C3%A9-luis-uriel-undefined-111a90380/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:zavalaurieloficial@gmail.com"><img src="https://img.shields.io/badge/Email-1a1a1a?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/zavala-zavala-jos%C3%A9-luis-uriel-undefined-111a90380/"><img src="https://img.shields.io/badge/LinkedIn-1a1a1a?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/ZavalaUriel"><img src="https://img.shields.io/badge/GitHub-1a1a1a?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
 
@@ -14,49 +14,81 @@
 
 <div align="center">
 
-### Stack
+<h3>—— &nbsp;S T A C K&nbsp; ——</h3>
 
-<a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="60" /></a>
-<a href="https://nestjs.com/"><img src="https://skillicons.dev/icons?i=nestjs" width="60" /></a>
-<a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="60" /></a>
-<a href="https://www.java.com/"><img src="https://skillicons.dev/icons?i=java" width="60" /></a>
-<a href="https://angular.dev/"><img src="https://skillicons.dev/icons?i=angular" width="60" /></a>
-<a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="60" /></a>
+<img src="https://img.shields.io/badge/TypeScript-0d0d0d?style=for-the-badge&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/NestJS-0d0d0d?style=for-the-badge&logo=nestjs&logoColor=white" /> <img src="https://img.shields.io/badge/Node.js-0d0d0d?style=for-the-badge&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Java-0d0d0d?style=for-the-badge&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Angular-0d0d0d?style=for-the-badge&logo=angular&logoColor=white" /> <img src="https://img.shields.io/badge/React-0d0d0d?style=for-the-badge&logo=react&logoColor=white" />
+<br>
+<img src="https://img.shields.io/badge/PostgreSQL-0d0d0d?style=for-the-badge&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-0d0d0d?style=for-the-badge&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-0d0d0d?style=for-the-badge&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/AWS-0d0d0d?style=for-the-badge&logo=amazonwebservices&logoColor=white" /> <img src="https://img.shields.io/badge/Nginx-0d0d0d?style=for-the-badge&logo=nginx&logoColor=white" /> <img src="https://img.shields.io/badge/Linux-0d0d0d?style=for-the-badge&logo=linux&logoColor=white" />
+
+<br><br>
+
+<h3>—— &nbsp;P R O Y E C T O S&nbsp; ——</h3>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/ZavalaUriel/tienda-api-docker"><img src="https://img.shields.io/badge/tienda--api--docker-0d0d0d?style=for-the-badge&logo=github&logoColor=white" /></a><br>
+<sub>API de tienda con pruebas en pytest e imagen Docker publicada en GHCR.</sub>
+
+<img src="https://img.shields.io/badge/Python-262626?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-262626?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/pytest-262626?style=flat-square&logo=pytest&logoColor=white" />
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/ZavalaUriel/devops-tienda"><img src="https://img.shields.io/badge/devops--tienda-0d0d0d?style=for-the-badge&logo=github&logoColor=white" /></a><br>
+<sub>Programa de tienda empaquetado y construido con GitHub Actions.</sub>
+
+<img src="https://img.shields.io/badge/Python-262626?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Actions-262626?style=flat-square&logo=githubactions&logoColor=white" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/ZavalaUriel/VisitorGuard-Biometric"><img src="https://img.shields.io/badge/VisitorGuard--Biometric-0d0d0d?style=for-the-badge&logo=github&logoColor=white" /></a><br>
+<sub>Control de acceso de visitantes con biometría.</sub>
+
+<img src="https://img.shields.io/badge/Biometría-262626?style=flat-square" />
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/ZavalaUriel/seguridad-login"><img src="https://img.shields.io/badge/seguridad--login-0d0d0d?style=for-the-badge&logo=github&logoColor=white" /></a><br>
+<sub>Login con buenas prácticas de seguridad.</sub>
+
+<img src="https://img.shields.io/badge/Seguridad-262626?style=flat-square" />
+
+</td>
+</tr>
+</table>
 
 <br>
 
-<a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="60" /></a>
-<a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="60" /></a>
-<a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="60" /></a>
-<a href="https://aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws" width="60" /></a>
-<a href="https://nginx.org/"><img src="https://skillicons.dev/icons?i=nginx" width="60" /></a>
-<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" width="60" /></a>
+<h3>—— &nbsp;A C T I V I D A D&nbsp; ——</h3>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ZavalaUriel&hide_border=true&background=00000000&stroke=3a3a3a&ring=e6e6e6&fire=ffffff&currStreakLabel=e6e6e6&sideLabels=8b8b8b&dates=6e6e6e&sideNums=ffffff&currStreakNum=ffffff" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=ZavalaUriel&hide_border=true&background=00000000&stroke=d0d0d0&ring=111111&fire=000000&currStreakLabel=111111&sideLabels=6e6e6e&dates=8b8b8b&sideNums=000000&currStreakNum=000000" />
+  <img src="https://streak-stats.demolab.com/?user=ZavalaUriel&hide_border=true&background=00000000&stroke=d0d0d0&ring=111111&fire=000000&currStreakLabel=111111&sideLabels=6e6e6e&dates=8b8b8b&sideNums=000000&currStreakNum=000000" height="170" />
+</picture>
 
 <br>
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZavalaUriel/ZavalaUriel/output/profile-3d-gris-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZavalaUriel/ZavalaUriel/output/profile-3d-gris.svg" />
+  <img alt="contribuciones en 3D" src="https://raw.githubusercontent.com/ZavalaUriel/ZavalaUriel/output/profile-3d-gris.svg" width="100%" />
+</picture>
 
-### GitHub
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ZavalaUriel&theme=github_dark" height="180" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ZavalaUriel&theme=github_dark" height="180" />
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com/?user=ZavalaUriel&hide_border=true&background=00000000&stroke=3178C6&ring=3178C6&fire=0ea5e9&currStreakLabel=3178C6&sideLabels=808080&dates=808080&sideNums=3178C6&currStreakNum=3178C6&titleColor=3178C6" height="180" />
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ZavalaUriel&bg_color=00000000&color=3178C6&line=3178C6&point=0ea5e9&area=true&area_color=3178C6&hide_border=true" width="90%" />
-
-<br><br>
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZavalaUriel/ZavalaUriel/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZavalaUriel/ZavalaUriel/output/github-contribution-grid-snake.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/ZavalaUriel/ZavalaUriel/output/github-contribution-grid-snake.svg" width="90%" />
+  <img alt="snake" src="https://raw.githubusercontent.com/ZavalaUriel/ZavalaUriel/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:595959,50:1f1f1f,100:000000&height=110&section=footer" width="100%" />
